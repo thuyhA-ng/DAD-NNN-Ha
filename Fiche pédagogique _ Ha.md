@@ -114,10 +114,22 @@ J’ai choisi le dragon parce qu’il fait partie de mon héritage culturel viet
 **Developpement des etapes du projet** 
 
 
+25/11/2026
+J'ai fait la recherche sur l’Image Tracking
 
+- Recherche sur la réalité augmentée accessible depuis un navigateur web, sans installation d’application.
+- Découverte de MindAR.js et d’A-Frame.
 
 img tracking script: https://hiukim.github.io/mind-ar-js-doc/  https://www.jsdelivr.com/package/npm/mind-ar 
-![screenshot](/source/testIMGtracking.png "track")
+
+- Recherche et suivi de tutoriels pour comprendre le fonctionnement de la reconnaissance d’image.
+- Création d’un fichier .mind à partir d’une image de référence.
+![screenshot](/source/imageconvertarget.png "targetfile")
+
+
+- Premier test avec un ancien modèle 3D de dragon (mal fait donc un peu déplacé)
+ ![screenshot](/source/testIMGtracking.png "track")
+
 
 Generate dragon scale
 link p5js: https://editor.p5js.org/ThuyHa/full/9R1mwE9gJ
