@@ -183,6 +183,7 @@ Combiner les deux choses deja fait, scanner, apres appuyer Continuer pour passer
 
 Faire un modele du body (sans ecailles) de dragon avec Blender
 - Premier essai en utilisant le UV Mapp ( mais c'est pas comme je veux, (moche et flat T.T))
+https://youtu.be/SWzurBQ81CM?si=Mgq9VRa0YLXX0MLs&t=21 
 
 ![screenshot](/source/uvmap.png "uv")
 ![screenshot](/source/uvmapapply.png "uvapply")
