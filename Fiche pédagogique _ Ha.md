@@ -114,7 +114,18 @@ J’ai choisi le dragon parce qu’il fait partie de mon héritage culturel viet
 **Developpement des etapes du projet** 
 
 
-25/11/2026
+Le projet commence par l’apparition d’un dragon d’origine, qui représente une image de départ liée à l’héritage et aux origines.
+Cette figure se fragmente ensuite en plusieurs éléments, comme si elle se déconstruisait.
+
+Le spectateur intervient alors dans une phase de transformation. Il peut choisir certains aspects visuels du dragon, comme les écailles, la silhouette ou la forme générale, à partir d’un système défini à l’avance.
+
+Ensuite, il explore l’espace et scanne plusieurs points pour activer les fragments du dragon.
+Lorsque tous les fragments sont réunis, le dragon se recompose sous une nouvelle forme.
+
+Le dragon final n’est pas une reproduction fidèle d’un dragon traditionnel, mais une réinterprétation visuelle et personnelle.
+
+
+**25/11/2026**
 J'ai fait la recherche sur l’Image Tracking
 
 - Recherche sur la réalité augmentée accessible depuis un navigateur web, sans installation d’application.
@@ -130,7 +141,8 @@ img tracking script: https://hiukim.github.io/mind-ar-js-doc/  https://www.jsdel
 - Premier test avec un ancien modèle 3D de dragon (mal fait donc un peu déplacé)
  ![screenshot](/source/testIMGtracking.png "track")
 
-27//11/2026
+**27//11/2026**
+
 J'ai fait un interface de création du motif en 2D
 
 - Generate dragon scale
@@ -145,23 +157,37 @@ Faire un site pour combiner le IMG Scan avec cet interface de creation et cherch
 avec ce scripts terminal: .\tools\cloudflared.exe tunnel --protocol http2 --url http://127.0.0.1:5500 
 ![screenshot](/source/links.png "cloudflare")
 
-Combiner les deux, scanner, apres appuyer Continuer pour passer à l'interface de creation du motifs
+Combiner les deux choses deja fait, scanner, apres appuyer Continuer pour passer à l'interface de creation du motifs
+
 ![screenshot](/source/trackimg.jpg "track2")
 ![screenshot](/source/captrackscr.PNG "captrack2")
 ![screenshot](/source/motifmobi.PNG "motif")
 
 **Prochaine étape :** trouver une manière de dupliquer et appliquer un motif dessiné sur un modèle 3D.
 
-30/11/2026 - 01/12/2026
+
+
+**30/11/2026 - 01/12/2026**
+
 Faire un modele du body de dragon avec Blender
 Premier essai en utilisant le UV Mapp ( mais c'est pas comme je veux, (moche et flat T.T))
 
-Penser à une nouvelle interface de creation du motif d'ecaille (3D au lieu de 2D)
+- Penser à une nouvelle interface de creation du motif d'ecaille (3D au lieu de 2D)
  ![screenshot](/source/Forme.png "newinterface")
  ![screenshot](/source/dessin.png "newinterface")
 
- Experimenter avec Geometry Nodes sur Blender pour savoir comment appliquer et dupliquer automatiquement a partir d'un seul motif
- (mais c'est pas trol naturel,... mal mis)
+- Experimenter avec Geometry Nodes sur Blender pour savoir comment appliquer et dupliquer automatiquement a partir d'un seul motif
+ (mais c'est pas trop naturel,... mal mis)
+
  ![screenshot](/source/testblendernode.png "geometrynode")
 
- 
+- Expérimentation du Raycasting en JavaScript pour appliquer et répartir les motifs sur le corps du dragon. Cette technique permet de détecter les points d’intersection avec la surface du modèle 3D afin de positionner les motifs.
+
+![screenshot](/source/web.png "createmotif")
+![screenshot](/source/result.png "appliquersurmodel")
+
+- Test avec telephone
+![screenshot](/source/mobi.PNG "mobi")
+![screenshot](/source/mobiweb.PNG "result")
+
+**Prochaine étape** : assembler le corps personnalisé avec la tête et la queue du dragon. Étudier le possibilite du rigging et de l’animation du modèle 3D après l’application des motifs créés par l’utilisateur.
