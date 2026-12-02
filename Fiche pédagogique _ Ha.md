@@ -130,8 +130,24 @@ img tracking script: https://hiukim.github.io/mind-ar-js-doc/  https://www.jsdel
 - Premier test avec un ancien modèle 3D de dragon (mal fait donc un peu déplacé)
  ![screenshot](/source/testIMGtracking.png "track")
 
+27//11/2026
+J'ai fait un interface de création du motif en 2D
 
-Generate dragon scale
+- Generate dragon scale
 link p5js: https://editor.p5js.org/ThuyHa/full/9R1mwE9gJ
 ![screenshot](/source/Screenshot%202026-11-27%20120713.png "democodedrawmodel")
 
+Faire un site pour combiner le IMG Scan avec cet interface de creation et chercher comment l'acceder depuis un telephone
+
+- Premier essai avec Ngrok (y a un limite de donnees), puis utilisation de Cloudflare Tunnel.
+- Création d’un lien HTTPS permettant d’ouvrir le site et d’utiliser la caméra directement sur un téléphone,,,.
+
+avec ce scripts terminal: .\tools\cloudflared.exe tunnel --protocol http2 --url http://127.0.0.1:5500 
+![screenshot](/source/links.png "cloudflare")
+
+Combiner les deux, scanner, apres appuyer Continuer pour passer à l'interface de creation du motifs
+![screenshot](/source/trackimg.jpg "track2")
+![screenshot](/source/captrackscr.PNG "captrack2")
+![screenshot](/source/motifmobi.PNG "motif")
+
+**Prochaine étape :** trouver une manière de dupliquer et appliquer un motif dessiné sur un modèle 3D.
