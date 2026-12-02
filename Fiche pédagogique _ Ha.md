@@ -144,6 +144,7 @@ img tracking script: https://hiukim.github.io/mind-ar-js-doc/  https://www.jsdel
 - Recherche et suivi de tutoriels pour comprendre le fonctionnement de la reconnaissance d’image.
 - Création d’un fichier .mind à partir d’une image de référence.
 ![screenshot](/source/imageconvertarget.png "targetfile")
+![screenshot](/source/targetscale10.png "targetfile")
 
 
 - Premier test avec un ancien modèle 3D de dragon (mal fait donc un peu déplacé)
