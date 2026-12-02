@@ -151,3 +151,17 @@ Combiner les deux, scanner, apres appuyer Continuer pour passer à l'interface d
 ![screenshot](/source/motifmobi.PNG "motif")
 
 **Prochaine étape :** trouver une manière de dupliquer et appliquer un motif dessiné sur un modèle 3D.
+
+30/11/2026 - 01/12/2026
+Faire un modele du body de dragon avec Blender
+Premier essai en utilisant le UV Mapp ( mais c'est pas comme je veux, (moche et flat T.T))
+
+Penser à une nouvelle interface de creation du motif d'ecaille (3D au lieu de 2D)
+ ![screenshot](/source/Forme.png "newinterface")
+ ![screenshot](/source/dessin.png "newinterface")
+
+ Experimenter avec Geometry Nodes sur Blender pour savoir comment appliquer et dupliquer automatiquement a partir d'un seul motif
+ (mais c'est pas trol naturel,... mal mis)
+ ![screenshot](/source/testblendernode.png "geometrynode")
+
+ 
