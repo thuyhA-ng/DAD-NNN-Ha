@@ -13,6 +13,9 @@
 ### Présentation personnelle
 
 // Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
+À court terme, j’aimerais approfondir mes compétences en création 2D et 3D, notamment dans les domaines du jeu vidéo et de l’animation. Après mon DNA, j’envisage de poursuivre mes études en master dans un domaine lié aux arts numériques, si possible en alternance, afin d’acquérir davantage d’expérience professionnelle.
+
+À long terme, j’aimerais travailler au sein d’un studio de jeu vidéo ou d’animation et participer à des projets créatifs en équipe.
 
 ### Compétences
 
